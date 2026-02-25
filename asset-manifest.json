@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/PremiumScroll/static/css/main.256995c5.css",
+    "main.js": "/PremiumScroll/static/js/main.40e6326d.js",
+    "index.html": "/PremiumScroll/index.html",
+    "main.256995c5.css.map": "/PremiumScroll/static/css/main.256995c5.css.map",
+    "main.40e6326d.js.map": "/PremiumScroll/static/js/main.40e6326d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.256995c5.css",
+    "static/js/main.40e6326d.js"
+  ]
+}
